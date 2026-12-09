@@ -1,6 +1,43 @@
 ## What I build
 
-<p align="center"><img src="assets/projects.svg" alt="Map of my projects: tyba (Kotlin Multiplatform app and its official extensions), Linux GUIs with a Rust core (kanata-gui, usbguard-gui), tooling (claude-dev-skills, which checks the Linux GUIs' UI and packaging) and a personal project (podcastificator)" width="100%"></p>
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryTextColor": "#ffffff", "lineColor": "#05ffa1", "edgeLabelBackground": "#0d0221", "clusterBkg": "#0d0221", "clusterBorder": "#ff71ce"}}}%%
+flowchart LR
+  subgraph frame[" "]
+    direction LR
+    subgraph tyba["📱 tyba · Kotlin Multiplatform"]
+      T[tyba app] --> E[official extensions]
+    end
+    subgraph linux["🐧 Linux GUIs · Rust core"]
+      K[kanata-gui]
+      U[usbguard-gui]
+    end
+    subgraph tools["🛠️ Tooling"]
+      S[claude-dev-skills]
+    end
+    subgraph personal["🎙️ Personal"]
+      P[podcastificator]
+    end
+    S -. checks UI and packaging of .-> linux
+  end
+
+  classDef g1 fill:#062a3a,stroke:#01cdfe,stroke-width:2px,color:#ffffff
+  classDef g2 fill:#3a0a2e,stroke:#ff71ce,stroke-width:2px,color:#ffffff
+  classDef g3 fill:#25103f,stroke:#b967ff,stroke-width:2px,color:#ffffff
+  classDef g4 fill:#06301f,stroke:#05ffa1,stroke-width:2px,color:#ffffff
+  class T,E g1
+  class K,U g2
+  class P g3
+  class S g4
+
+  style frame fill:#0d0221,stroke:#ff71ce,stroke-width:3px
+  style tyba fill:#120830,stroke:#01cdfe,stroke-width:2px,color:#01cdfe
+  style linux fill:#1f0630,stroke:#ff71ce,stroke-width:2px,color:#ff71ce
+  style personal fill:#1a0a33,stroke:#b967ff,stroke-width:2px,color:#b967ff
+  style tools fill:#08201f,stroke:#05ffa1,stroke-width:2px,color:#05ffa1
+  linkStyle 0 stroke:#01cdfe,stroke-width:2px
+  linkStyle 1 stroke:#05ffa1,stroke-width:2px
+```
 
 **tyba** — [app](https://github.com/marcosfariasdevops/tyba) · [extensions](https://github.com/marcosfariasdevops/tyba-official-extensions)
 One app to view many kinds of media, on desktop and mobile from a single Kotlin codebase. Sources come in as extensions; the official ones stick to self-hosted servers and public-domain content.
