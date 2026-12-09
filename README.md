@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryTextColor": "#ffffff", "lineColor": "#05ffa1", "edgeLabelBackground": "#0d0221", "clusterBkg": "#14062b", "clusterBorder": "#b967ff", "titleColor": "#fffb96"}}}%%
 flowchart LR
-  subgraph sky["░▒▓ W H A T &nbsp; I &nbsp; B U I L D ▓▒░"]
+  subgraph sky[" "]
     direction LR
     subgraph tyba["📱 tyba · Kotlin Multiplatform"]
       T[tyba app] --> E[official extensions]
