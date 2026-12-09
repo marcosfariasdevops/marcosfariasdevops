@@ -1,9 +1,9 @@
 ## What I build
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryTextColor": "#ffffff", "lineColor": "#05ffa1", "edgeLabelBackground": "#0d0221", "clusterBkg": "#14062b", "clusterBorder": "#b967ff", "titleColor": "#fffb96"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryTextColor": "#ffffff", "lineColor": "#05ffa1", "edgeLabelBackground": "#0d0221", "clusterBkg": "#0d0221", "clusterBorder": "#ff71ce"}}}%%
 flowchart LR
-  subgraph sky[" "]
+  subgraph frame[" "]
     direction LR
     subgraph tyba["📱 tyba · Kotlin Multiplatform"]
       T[tyba app] --> E[official extensions]
@@ -21,20 +21,20 @@ flowchart LR
     S -. checks UI and packaging of .-> linux
   end
 
-  classDef cyan fill:#062a3a,stroke:#01cdfe,stroke-width:2px,color:#e6fbff
-  classDef pink fill:#3a0a2e,stroke:#ff71ce,stroke-width:2px,color:#ffe6f6
-  classDef mint fill:#06301f,stroke:#05ffa1,stroke-width:2px,color:#e6fff4
-  classDef purple fill:#25103f,stroke:#b967ff,stroke-width:2px,color:#f3e8ff
-  class T,E cyan
-  class K,U pink
-  class S mint
-  class P purple
+  classDef g1 fill:#062a3a,stroke:#01cdfe,stroke-width:2px,color:#ffffff
+  classDef g2 fill:#3a0a2e,stroke:#ff71ce,stroke-width:2px,color:#ffffff
+  classDef g3 fill:#25103f,stroke:#b967ff,stroke-width:2px,color:#ffffff
+  classDef g4 fill:#06301f,stroke:#05ffa1,stroke-width:2px,color:#ffffff
+  class T,E g1
+  class K,U g2
+  class P g3
+  class S g4
 
-  style sky fill:#0d0221,stroke:#ff71ce,stroke-width:3px,color:#fffb96
+  style frame fill:#0d0221,stroke:#ff71ce,stroke-width:3px
   style tyba fill:#120830,stroke:#01cdfe,stroke-width:2px,color:#01cdfe
   style linux fill:#1f0630,stroke:#ff71ce,stroke-width:2px,color:#ff71ce
-  style tools fill:#08201f,stroke:#05ffa1,stroke-width:2px,color:#05ffa1
   style personal fill:#1a0a33,stroke:#b967ff,stroke-width:2px,color:#b967ff
+  style tools fill:#08201f,stroke:#05ffa1,stroke-width:2px,color:#05ffa1
   linkStyle 0 stroke:#01cdfe,stroke-width:2px
   linkStyle 1 stroke:#05ffa1,stroke-width:2px
 ```
