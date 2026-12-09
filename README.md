@@ -1,10 +1,3 @@
-# Hi, I'm Marcos 👋
-
-Computer Science student who builds **cross-platform apps** and **native Linux desktop apps**.
-Portuguese (native), English and Japanese (learning). AI is a tool in the toolbox, and I use it.
-
-🌐 [marcosfarias.dev](https://marcosfarias.dev)
-
 ## What I build
 
 **Cross-platform apps with Kotlin Multiplatform**
