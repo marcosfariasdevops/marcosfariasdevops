@@ -1,22 +1,6 @@
 ## What I build
 
-```mermaid
-flowchart LR
-  subgraph tyba["📱 tyba · Kotlin Multiplatform"]
-    T[tyba app] --> E[official extensions]
-  end
-  subgraph linux["🐧 Linux GUIs · Rust core"]
-    K[kanata-gui]
-    U[usbguard-gui]
-  end
-  subgraph personal["🎙️ Personal"]
-    P[podcastificator]
-  end
-  subgraph tools["🛠️ Tooling"]
-    S[claude-dev-skills]
-  end
-  S -. checks UI and packaging of .-> linux
-```
+<p align="center"><img src="assets/projects.svg" alt="Map of my projects: tyba (Kotlin Multiplatform app and its official extensions), Linux GUIs with a Rust core (kanata-gui, usbguard-gui), tooling (claude-dev-skills, which checks the Linux GUIs' UI and packaging) and a personal project (podcastificator)" width="100%"></p>
 
 **tyba** — [app](https://github.com/marcosfariasdevops/tyba) · [extensions](https://github.com/marcosfariasdevops/tyba-official-extensions)
 One app to view many kinds of media, on desktop and mobile from a single Kotlin codebase. Sources come in as extensions; the official ones stick to self-hosted servers and public-domain content.
