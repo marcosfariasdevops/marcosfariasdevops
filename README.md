@@ -1,56 +1,33 @@
-## What I build
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/headline-dark.svg">
+  <img src="assets/headline-light.svg" width="840" alt="Data, AI and open source software.">
+</picture>
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryTextColor": "#ffffff", "lineColor": "#05ffa1", "edgeLabelBackground": "#0d0221", "clusterBkg": "#0d0221", "clusterBorder": "#ff71ce"}}}%%
-flowchart LR
-  subgraph frame[" "]
-    direction LR
-    subgraph tyba["📱 tyba · Kotlin Multiplatform"]
-      T[tyba app] --> E[official extensions]
-    end
-    subgraph linux["🐧 Linux GUIs · Rust core"]
-      K[kanata-gui]
-      U[usbguard-gui]
-    end
-    subgraph tools["🛠️ Tooling"]
-      S[claude-dev-skills]
-    end
-    subgraph personal["🎙️ Personal"]
-      P[podcastificator]
-    end
-    S -. checks UI and packaging of .-> linux
-  end
+I'm a programmer and Computer Science student at UEPB, in Brazil. I spent two years in data science and AI research; today I build tools for AI agents, apps and websites.
 
-  classDef g1 fill:#062a3a,stroke:#01cdfe,stroke-width:2px,color:#ffffff
-  classDef g2 fill:#3a0a2e,stroke:#ff71ce,stroke-width:2px,color:#ffffff
-  classDef g3 fill:#25103f,stroke:#b967ff,stroke-width:2px,color:#ffffff
-  classDef g4 fill:#06301f,stroke:#05ffa1,stroke-width:2px,color:#ffffff
-  class T,E g1
-  class K,U g2
-  class P g3
-  class S g4
+[**Website**](https://marcosfarias.dev/en/) · [**Resume**](https://marcosfarias.dev/en/resume/) · [**Email**](mailto:contact@marcosfarias.dev)
 
-  style frame fill:#0d0221,stroke:#ff71ce,stroke-width:3px
-  style tyba fill:#120830,stroke:#01cdfe,stroke-width:2px,color:#01cdfe
-  style linux fill:#1f0630,stroke:#ff71ce,stroke-width:2px,color:#ff71ce
-  style personal fill:#1a0a33,stroke:#b967ff,stroke-width:2px,color:#b967ff
-  style tools fill:#08201f,stroke:#05ffa1,stroke-width:2px,color:#05ffa1
-  linkStyle 0 stroke:#01cdfe,stroke-width:2px
-  linkStyle 1 stroke:#05ffa1,stroke-width:2px
-```
+## Projects
 
-**tyba** — [app](https://github.com/marcosfariasdevops/tyba) · [extensions](https://github.com/marcosfariasdevops/tyba-official-extensions)
-One app to view many kinds of media, on desktop and mobile from a single Kotlin codebase. Sources come in as extensions; the official ones stick to self-hosted servers and public-domain content.
-
-**Linux GUIs** — [kanata-gui](https://github.com/marcosfariasdevops/kanata-gui) · [usbguard-gui](https://github.com/marcosfariasdevops/usbguard-gui)
-Great CLI tools deserve a friendly face. Each project has one Rust core and a native front-end per desktop (KDE with Kirigami, GNOME with libadwaita), so it feels at home wherever you run it.
-
-**podcastificator** — [repo](https://github.com/marcosfariasdevops/podcastificator)
-A personal project born from making a podcast: transcribe with Whisper, cut, order and render episodes with FFmpeg.
-
-**claude-dev-skills** — [repo](https://github.com/marcosfariasdevops/claude-dev-skills)
-The Claude Code skills I use on all of the above: KDE/GNOME/Material 3 compliance, Flatpak and native packaging, repo workflow.
+<p align="center">
+  <a href="https://github.com/marcosfariasdevops/estafeta"><img src="assets/estafeta.svg" width="412" alt="estafeta: hands tasks to AI agents by contract, each one in a sandbox (in development)"></a>
+  <a href="https://github.com/marcosfariasdevops/tyba"><img src="assets/tyba.svg" width="412" alt="tyba: video, podcasts, comics and books in one app, with no account"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/marcosfariasdevops/usbguard-gui"><img src="assets/usbguard-gui.svg" width="412" alt="usbguard-gui: allow or block every USB device, native on KDE and GNOME"></a>
+  <a href="https://github.com/marcosfariasdevops/kanata-gui"><img src="assets/kanata-gui.svg" width="412" alt="kanata-gui: remap the keyboard without a config file"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/marcosfariasdevops/podcastificator"><img src="assets/podcastificator.svg" width="412" alt="podcastificator: edit a podcast by deleting text"></a>
+  <a href="https://github.com/marcosfariasdevops/claude-dev-skills"><img src="assets/claude-dev-skills.svg" width="412" alt="claude-dev-skills: platform rules for coding agents"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/marcosfariasdevops/repo-standard"><img src="assets/repo-standard.svg" width="412" alt="repo-standard: one standard for GitHub repositories"></a>
+  <a href="https://github.com/marcosfariasdevops/tyba-official-extensions"><img src="assets/tyba-official-extensions.svg" width="412" alt="tyba-official-extensions: official extensions for tyba"></a>
+</p>
 
 ## Toolbox
 
-Rust · Kotlin Multiplatform · Python · C · Qt/Kirigami · GTK/libadwaita · Linux (Arch Linux, Fedora)
+| Data and AI | Apps | Websites | Foundations |
+| --- | --- | --- | --- |
+| Python, Pandas, scikit-learn, TensorFlow, Airflow | Kotlin, Compose Multiplatform, Rust, Qt, Kirigami, GTK | Astro, TypeScript, CSS | C, Linux (Arch Linux, Fedora), Podman, Git |
